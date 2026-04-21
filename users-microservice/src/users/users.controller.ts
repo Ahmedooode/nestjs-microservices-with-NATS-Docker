@@ -7,6 +7,6 @@ export class UserMicroserviceController {
   @MessagePattern({ cmd: 'createUser' })
   createUser(@Payload() data: CreateUserDto) {
     console.log(data);
-    return data;
+    return { cmd: 'success' };
   }
 }
